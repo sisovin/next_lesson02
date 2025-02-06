@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# misc
+.vscode/*
+!.vscode/settings.json
+/Learning_Docs.md
+
